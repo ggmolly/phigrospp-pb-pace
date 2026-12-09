@@ -1,5 +1,7 @@
 # PB pace
 
+[![License](https://img.shields.io/github/license/ggmolly/phigrospp-pb-pace)](LICENSE)
+
 A mod for [Phigros++](https://github.com/ggmolly/PhigrosPlusPlus) that races your best play of a chart: under the score, "+12,340" in gold says how far ahead of it you are at this point of the song, "-4,210" in red how far behind, and "PB gone" once the rest of the chart can't make up for it.
 
 ![Under the score, +2,514 ahead of the best play, then -12,309 behind it, then PB gone](preview.gif)
