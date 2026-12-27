@@ -6,7 +6,10 @@ local ui, IO = phigrospp.ui, CS.System.IO
 local DIR = phigrospp.root .. "/pb-pace/"
 local AHEAD, BEHIND, GONE = { 1, 0.925, 0.627, 1 }, { 0.886, 0.412, 0.427, 1 }, { 0.627, 0.627, 0.627, 1 }
 
-local restartGone = setting("Restart once the best is out of reach", false, { tab = "PB pace" })
+local TAB, SONG = "PB pace", "During a song"
+category(SONG, "play", { tab = TAB })
+local restartGone = setting("Restart once the best is out of reach", false, { tab = TAB, category = SONG,
+  hint = "When Perfects on every note left can't beat it" })
 
 IO.Directory.CreateDirectory(DIR)
 

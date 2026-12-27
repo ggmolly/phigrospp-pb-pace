@@ -10,7 +10,7 @@ A mod for [Phigros++](https://github.com/ggmolly/PhigrosPlusPlus) that races you
 
 Open the **Mods** tab of the game's settings and pick PB pace in the catalog, or open [this link](phigrospp://install/ggmolly/phigrospp-pb-pace) on the device.
 
-It needs Phigros++ 1.2.3 or newer.
+It needs Phigros++ 1.12.0 or newer.
 
 ## How it works
 
