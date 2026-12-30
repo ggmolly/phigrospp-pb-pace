@@ -10,11 +10,11 @@ A mod for [Phigros++](https://github.com/ggmolly/PhigrosPlusPlus) that races you
 
 Open the **Mods** tab of the game's settings and pick PB pace in the catalog, or open [this link](phigrospp://install/ggmolly/phigrospp-pb-pace) on the device.
 
-It needs Phigros++ 1.12.0 or newer.
+It needs Phigros++ 1.13.0 or newer.
 
 ## How it works
 
-Each play keeps its score by song time, and the one that becomes your best (or ties it) on a chart, level and set of modifiers is kept in `phigros++/pb-pace/`. Until a play has become the best with the mod installed, that chart shows nothing.
+Each play keeps its score by song time, and the one that becomes your best (or ties it) on a chart, level and set of modifiers is kept in `phigros++/data/ggmolly/phigrospp-pb-pace/`. Until a play has become the best with the mod installed, that chart shows nothing.
 
 "PB gone" shows as soon as even a Perfect on every note left would end under the best. With **Restart once the best is out of reach** on, in the mod's own tab of the settings, the song starts again right then.
 

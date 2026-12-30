@@ -1,7 +1,7 @@
 -- pb pace: under the score, how far ahead or behind the best play of the chart (same level and modifiers) the player
 -- is at the same song time, or "PB gone" once the rest of the chart can't make up for it
 
-local ui, IO = phigrospp.ui, CS.System.IO
+local ui = phigrospp.ui
 
 local DIR = phigrospp.root .. "/pb-pace/"
 local AHEAD, BEHIND, GONE = { 1, 0.925, 0.627, 1 }, { 0.886, 0.412, 0.427, 1 }, { 0.627, 0.627, 0.627, 1 }
@@ -10,8 +10,6 @@ local TAB, SONG = "PB pace", "During a song"
 category(SONG, "play", { tab = TAB })
 local restartGone = setting("Restart once the best is out of reach", false, { tab = TAB, category = SONG,
   hint = "When Perfects on every note left can't beat it" })
-
-IO.Directory.CreateDirectory(DIR)
 
 local file -- where the best's curve of the chart, level and modifiers being played is kept, nil when not tracked
 local curve -- the play's score by song time, { { ms, score }... }, nil once it jumped
@@ -31,7 +29,7 @@ on("song", function(chart)
   if replaying() or not phigrospp.counts() then return end
   file = ("%s%s.%s.%d.json"):format(DIR, chart.id, chart.difficulty, (phigrospp.modifiers.play()))
   notes, curve, at, gone = chart.notes, {}, 0, false
-  target = IO.File.Exists(file) and phigrospp.json.decode(phigrospp.read(file))
+  target = phigrospp.exists(file) and phigrospp.json.decode(phigrospp.read(file))
   if not target then return end
   local Screen = CS.UnityEngine.Screen
   local u = Screen.height / 1080
